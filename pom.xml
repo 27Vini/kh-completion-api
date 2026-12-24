@@ -10,7 +10,7 @@
     </parent>
     <groupId>com.vinicius</groupId>
     <artifactId>kh-completion-api</artifactId>
-    <version>0.0.1-SNAPSHOT</version>
+    <version>1.0.0</version>
     <name>kh-completion-api</name>
     <description>kh-completion-api</description>
     <url/>
